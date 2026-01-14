@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="ICM_IOS/Base.lproj/Main.storyboard" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.1.1" build-num="17B100"/>
+    </header>
+    <body>
+      <trans-unit id="7Sp-ly-kTU.text" xml:space="preserve">
+        <source>170 cm</source>
+        <target>170 cm</target>
+        <note>Class = "UILabel"; text = "170 cm"; ObjectID = "7Sp-ly-kTU";</note>
+      </trans-unit>
+      <trans-unit id="80u-oY-RnO.text" xml:space="preserve">
+        <source>0.00</source>
+        <target>0.00</target>
+        <note>Class = "UILabel"; text = "0.00"; ObjectID = "80u-oY-RnO";</note>
+      </trans-unit>
+      <trans-unit id="Fev-A6-5RE.text" xml:space="preserve">
+        <source>Altura:</source>
+        <target>Altura:</target>
+        <note>Class = "UILabel"; text = "Altura:"; ObjectID = "Fev-A6-5RE";</note>
+      </trans-unit>
+      <trans-unit id="NbD-99-cqz.text" xml:space="preserve">
+        <source>50 Kg</source>
+        <target>50 Kg</target>
+        <note>Class = "UILabel"; text = "50 Kg"; ObjectID = "NbD-99-cqz";</note>
+      </trans-unit>
+      <trans-unit id="brQ-5V-CeO.text" xml:space="preserve">
+        <source>Peso:</source>
+        <target>Peso:</target>
+        <note>Class = "UILabel"; text = "Peso:"; ObjectID = "brQ-5V-CeO";</note>
+      </trans-unit>
+      <trans-unit id="cbM-gB-pbg.text" xml:space="preserve">
+        <source>Description</source>
+        <target>Description</target>
+        <note>Class = "UILabel"; text = "Description"; ObjectID = "cbM-gB-pbg";</note>
+      </trans-unit>
+      <trans-unit id="ovi-9K-8cz.configuration.title" xml:space="preserve">
+        <source>Calcular IMC</source>
+        <target>Calcular IMC</target>
+        <note>Class = "UIButton"; configuration.title = "Calcular IMC"; ObjectID = "ovi-9K-8cz";</note>
+      </trans-unit>
+      <trans-unit id="ovi-9K-8cz.normalTitle" xml:space="preserve">
+        <source>Button</source>
+        <target>Button</target>
+        <note>Class = "UIButton"; normalTitle = "Button"; ObjectID = "ovi-9K-8cz";</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="ICM_IOS/InfoPlist.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.1.1" build-num="17B100"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>ICM_IOS</source>
+        <target state="new">ICM_IOS</target>
+        <note>Bundle name</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

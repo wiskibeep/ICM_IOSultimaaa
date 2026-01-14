@@ -20,7 +20,10 @@ class ControlRefactor: UIViewController {
     
     @IBOutlet weak var heightSteppers: UIStepper!
     
+    
     @IBOutlet weak var ResultLabel: UILabel!
+    
+    
     
     @IBOutlet weak var MoreInformation: UILabel!
     
@@ -125,7 +128,8 @@ class ControlRefactor: UIViewController {
         }
         
         
-        ResultLabel.text = resultClear
+        MoreInformation.text = resultClear
+        MoreInformation.textColor = resultColor
         ResultLabel.textColor = resultColor
         
     }
